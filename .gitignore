@@ -1,0 +1,13 @@
+*.log
+*.err
+*.out
+*.o
+*.res
+empty.txt
+*.exe
+*.dll
+*.pdb
+*.obj
+build/
+dist/
+node_modules/
